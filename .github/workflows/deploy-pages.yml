@@ -1,8 +1,5 @@
 name: Deploy portfolio to Pages
 on:
-  push:
-    branches: [main]
-    paths: ['public/rachel-portfolio/**']
   workflow_dispatch:
 permissions:
   contents: read
